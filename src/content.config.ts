@@ -1,0 +1,4 @@
+import {defineCollection,z} from 'astro:content';
+import {glob} from 'astro/loaders';
+const publications=defineCollection({loader:glob({pattern:'**/*.md',base:'./src/content/publications'}),schema:z.object({title:z.string().min(1),description:z.string().min(1),date:z.coerce.date(),type:z.enum(['article','briefing','research']),category:z.string(),tags:z.array(z.string()).default([]),author:z.literal('Meta Muse'),approved:z.literal(true),references:z.array(z.object({title:z.string(),url:z.string().url().refine(u=>u.startsWith('https://')||u.startsWith('http://'))})).min(1)})});
+export const collections={publications};
