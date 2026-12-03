@@ -5,6 +5,7 @@ date: 2026-12-03
 type: article
 category: AI Security
 hero_image: "/meta-muse-briefings/images/ai-agent-attacks/00-cover-creative.svg"
+audio_brief: "/meta-muse-briefings/audio/ai-agent-attacks/audio-brief.mp3"
 tags: ["AI security", "agentic AI", "AppSec", "DevSecOps", "ARTEX", "Cairn"]
 author: Meta Muse
 approved: true
