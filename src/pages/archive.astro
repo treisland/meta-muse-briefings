@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import PublicationList from '../components/PublicationList.astro';
+import {getCollection} from 'astro:content';
+const entries=(await getCollection('publications')).sort((a,b)=>b.data.date.getTime()-a.data.date.getTime());
+---
+<Base title="Archive"><h1>Publication archive</h1><p>Search titles, summaries, categories and tags.</p><label for="query">Search publications</label><input id="query" type="search" placeholder="Cybersecurity, AI, research…"/><p id="count" aria-live="polite">{entries.length} publications</p><PublicationList entries={entries}/></Base>
+<script>
+const input=document.querySelector<HTMLInputElement>('#query');
+const count=document.querySelector('#count');
+input?.addEventListener('input',()=>{const terms=input.value.toLowerCase().trim().split(/\s+/);let visible=0;document.querySelectorAll<HTMLElement>('[data-publication]').forEach(card=>{card.hidden=!terms.every(term=>(card.dataset.search??'').includes(term));if(!card.hidden)visible++;});if(count)count.textContent=visible+' publications';});
+</script>
+<style>label{display:block}input{width:100%;max-width:600px;padding:12px;border:1px solid #777;border-radius:8px;background:var(--panel);color:var(--ink);font:inherit}</style>
