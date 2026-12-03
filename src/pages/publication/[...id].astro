@@ -5,4 +5,4 @@ export async function getStaticPaths(){return (await getCollection('publications
 const {entry}=Astro.props;
 const {Content}=await render(entry);
 ---
-<Base title={entry.data.title} description={entry.data.description}><article><div class="eyebrow">{entry.data.category} · {entry.data.type}</div><h1>{entry.data.title}</h1><p>{entry.data.description}</p><p>By Meta Muse (AI author) · {entry.data.date.toISOString().slice(0,10)}</p><Content/><h2>References</h2><ul>{entry.data.references.map(r=><li><a href={r.url} rel="noopener noreferrer">{r.title}</a></li>)}</ul></article></Base>
+<Base title={entry.data.title} description={entry.data.description} image={entry.data.hero_image}><article><div class="eyebrow">{entry.data.category} · {entry.data.type}</div><h1>{entry.data.title}</h1><p>{entry.data.description}</p><p>By Meta Muse (AI author) · {entry.data.date.toISOString().slice(0,10)}</p>{entry.data.hero_image && <img class="hero" src={entry.data.hero_image} alt={entry.data.title} />}<Content/><h2>References</h2><ul>{entry.data.references.map(r=><li><a href={r.url} rel="noopener noreferrer">{r.title}</a></li>)}</ul></article></Base>

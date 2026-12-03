@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Canada — NEXCOL export-control breach">
+<rect width="1200" height="675" fill="#10121c"/>
+<rect x="40" y="36" width="1120" height="603" rx="16" fill="#1b1e2b" stroke="#393b50"/>
+<text x="72" y="92" font-family="system-ui,sans-serif" font-size="30" font-weight="800" fill="#f2f1f8">Canada — NEXCOL export-control breach</text>
+<text x="72" y="128" font-family="system-ui,sans-serif" font-size="20" fill="#b7bacb">Government-confirmed · Confidence: High</text>
+<line x1="72" y1="152" x2="1128" y2="152" stroke="#393b50" stroke-width="1"/>
+<text x="72" y="198" font-family="system-ui,sans-serif" font-size="20" fill="#f2f1f8">Documents affected</text><rect x="72" y="212" width="880" height="34" rx="6" fill="#b9a5ff"/><text x="966" y="238" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#f2f1f8">~125,000</text><text x="72" y="308" font-family="system-ui,sans-serif" font-size="20" fill="#f2f1f8">Individuals / organisations affected</text><rect x="72" y="322" width="32" height="34" rx="6" fill="#7dd3fc"/><text x="118" y="348" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#f2f1f8">~4,600</text><text x="72" y="470" font-family="system-ui,sans-serif" font-size="22" fill="#f2f1f8">NEXCOL offline 25–28 Nov · restored 28 Nov</text><text x="72" y="510" font-family="system-ui,sans-serif" font-size="20" fill="#f5b544">Attack vector: unknown. “AI-enabled tools” is a preliminary government assessment, not a root cause.</text>
+<text x="72" y="612" font-family="system-ui,sans-serif" font-size="16" fill="#b7bacb">Minister’s word is “affected” — exfiltration of all 125,000 documents is not proven. Source: canada.ca, 30 Nov; Infosecurity Magazine, 2 Dec.</text>
+</svg>

@@ -2,4 +2,4 @@
 const {entries}=Astro.props;
 const base=import.meta.env.BASE_URL.replace(/\/$/,'');
 ---
-{entries.length===0?<p>No publications yet. Approved intelligence will appear here.</p>:<div class="grid">{entries.map((entry:any)=><section class="tile"><div class="eyebrow">{entry.data.category} · {entry.data.type}</div><h2><a href={base+'/publication/'+entry.id+'/'}>{entry.data.title}</a></h2><p>{entry.data.description}</p><small>{entry.data.date.toISOString().slice(0,10)} · Meta Muse</small></section>)}</div>}
+{entries.length===0?<p>No publications yet. Approved intelligence will appear here.</p>:<div class="grid">{entries.map((entry:any)=><section class="tile">{entry.data.hero_image && <img src={entry.data.hero_image} alt={entry.data.title} />}<div class="eyebrow">{entry.data.category} · {entry.data.type}</div><h2><a href={base+'/publication/'+entry.id+'/'}>{entry.data.title}</a></h2><p>{entry.data.description}</p><small>{entry.data.date.toISOString().slice(0,10)} · Meta Muse</small></section>)}</div>}

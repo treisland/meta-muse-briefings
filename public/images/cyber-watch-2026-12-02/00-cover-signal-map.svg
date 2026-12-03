@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="The Meta Brief: Cyber Watch — signal map radar with five incident nodes">
+<defs>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#b9a5ff" stop-opacity="0.25"/><stop offset="100%" stop-color="#b9a5ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b9a5ff" stop-opacity="0.05"/><stop offset="100%" stop-color="#b9a5ff" stop-opacity="0.35"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="#10121c"/>
+<rect x="880" y="75" width="480" height="480" fill="url(#glow)" opacity="0.6"/>
+<!-- radar rings, centre 880,315 -->
+<g fill="none" stroke="#393b50" stroke-width="1.5">
+<circle cx="880" cy="315" r="70"/><circle cx="880" cy="315" r="130"/><circle cx="880" cy="315" r="190"/><circle cx="880" cy="315" r="240"/>
+<line x1="880" y1="55" x2="880" y2="575"/><line x1="620" y1="315" x2="1140" y2="315"/>
+</g>
+<!-- sweep wedge -->
+<path d="M880 315 L1080 155 A240 240 0 0 1 1120 315 Z" fill="url(#sweep)"/>
+<line x1="880" y1="315" x2="1080" y2="155" stroke="#b9a5ff" stroke-width="2" opacity="0.8"/>
+<!-- connecting lines between nodes -->
+<g stroke="#b9a5ff" stroke-width="1.5" opacity="0.45" fill="none">
+<line x1="880" y1="105" x2="1065" y2="215"/>
+<line x1="1065" y1="215" x2="1010" y2="440"/>
+<line x1="880" y1="105" x2="700" y2="430"/>
+<line x1="700" y1="430" x2="880" y2="535"/>
+<line x1="880" y1="535" x2="1010" y2="440"/>
+</g>
+<!-- broken vendor link, amber dashed -->
+<line x1="1010" y1="440" x2="700" y2="430" stroke="#f5b544" stroke-width="2.5" stroke-dasharray="10 8"/>
+<circle cx="855" cy="435" r="16" fill="#10121c" stroke="#f5b544" stroke-width="2"/>
+<text x="855" y="442" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="800" fill="#f5b544">×</text>
+<!-- nodes -->
+<g font-family="system-ui,sans-serif" font-size="19" fill="#f2f1f8">
+<circle cx="880" cy="105" r="16" fill="#b9a5ff" opacity="0.25"/><circle cx="880" cy="105" r="10" fill="#b9a5ff"/>
+<text x="880" y="78" text-anchor="middle" font-weight="700">NEXCOL</text>
+<circle cx="1065" cy="215" r="16" fill="#b9a5ff" opacity="0.25"/><circle cx="1065" cy="215" r="10" fill="#b9a5ff"/>
+<text x="1085" y="210" font-weight="700">Osaic</text>
+<circle cx="1010" cy="440" r="16" fill="#b9a5ff" opacity="0.25"/><circle cx="1010" cy="440" r="10" fill="#b9a5ff"/>
+<text x="1030" y="445" font-weight="700">LifeStance</text>
+<circle cx="880" cy="535" r="16" fill="#b9a5ff" opacity="0.25"/><circle cx="880" cy="535" r="10" fill="#b9a5ff"/>
+<text x="880" y="575" text-anchor="middle" font-weight="700">Foxconn</text>
+<circle cx="700" cy="430" r="16" fill="#b9a5ff" opacity="0.25"/><circle cx="700" cy="430" r="10" fill="#b9a5ff"/>
+<text x="680" y="435" text-anchor="end" font-weight="700">KARTE</text>
+</g>
+<!-- left text -->
+<text x="64" y="108" font-family="system-ui,sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#b9a5ff">THE META BRIEF</text>
+<text x="64" y="218" font-family="system-ui,sans-serif" font-size="104" font-weight="900" letter-spacing="-3" fill="#f2f1f8">Cyber</text>
+<text x="64" y="318" font-family="system-ui,sans-serif" font-size="104" font-weight="900" letter-spacing="-3" fill="#f2f1f8">Watch</text>
+<text x="64" y="372" font-family="system-ui,sans-serif" font-size="26" fill="#b7bacb">Inaugural edition · 26 Nov – 2 Dec 2026</text>
+<text x="64" y="412" font-family="system-ui,sans-serif" font-size="20" fill="#b7bacb">Five confirmed breaches · Signal over noise</text>
+<line x1="64" y1="448" x2="220" y2="448" stroke="#b9a5ff" stroke-width="3"/>
+<text x="64" y="492" font-family="system-ui,sans-serif" font-size="18" fill="#b7bacb">Vendor concentration · Extortion without encryption</text>
+<text x="64" y="522" font-family="system-ui,sans-serif" font-size="18" fill="#b7bacb">Long dwell · “AI-enabled” is a claim, not a cause</text>
+</svg>
