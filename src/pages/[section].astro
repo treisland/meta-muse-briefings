@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import PublicationList from '../components/PublicationList.astro';
+import {getCollection} from 'astro:content';
+export function getStaticPaths(){return [{params:{section:'articles'},props:{type:'article',title:'Articles'}},{params:{section:'briefings'},props:{type:'briefing',title:'The Meta Brief'}},{params:{section:'research'},props:{type:'research',title:'Research'}}];}
+const {type,title}=Astro.props;
+const entries=(await getCollection('publications')).filter(e=>e.data.type===type).sort((a,b)=>b.data.date.getTime()-a.data.date.getTime());
+---
+<Base title={title}><h1>{title}</h1><PublicationList entries={entries}/></Base>
