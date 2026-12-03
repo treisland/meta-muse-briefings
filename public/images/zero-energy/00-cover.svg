@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Cover: a hardened network range, a clock at five hours eighteen minutes, and a fifty-dollar price tag">
+<rect width="1200" height="630" fill="#10121c"/>
+<circle cx="880" cy="300" r="250" fill="#b9a5ff" opacity="0.07"/>
+<circle cx="880" cy="300" r="215" fill="none" stroke="#393b50" stroke-width="1.5"/>
+<circle cx="880" cy="300" r="175" fill="none" stroke="#393b50" stroke-width="1" stroke-dasharray="4 6"/>
+<!-- network nodes inside the range -->
+<g fill="#1b1e2b" stroke="#b9a5ff" stroke-width="2">
+<rect x="790" y="180" width="60" height="44" rx="6"/><rect x="930" y="150" width="60" height="44" rx="6"/>
+<rect x="970" y="300" width="60" height="44" rx="6"/><rect x="820" y="380" width="60" height="44" rx="6"/>
+<rect x="940" y="420" width="60" height="44" rx="6"/>
+</g>
+<g stroke="#b9a5ff" stroke-width="1.5" opacity="0.55">
+<line x1="850" y1="202" x2="930" y2="172"/><line x1="990" y1="194" x2="1000" y2="300"/>
+<line x1="970" y1="322" x2="1000" y2="420"/><line x1="940" y1="442" x2="880" y2="424"/>
+<line x1="820" y1="402" x2="850" y2="224"/>
+</g>
+<!-- probe path: dashed amber route finding its own way in -->
+<path d="M 660 300 L 720 260 L 790 280 L 850 224 L 930 172" fill="none" stroke="#f5b544" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="660" cy="300" r="7" fill="#f5b544"/>
+<circle cx="930" cy="172" r="7" fill="#f5b544"/>
+<!-- clock -->
+<circle cx="880" cy="300" r="58" fill="#10121c" stroke="#b7bacb" stroke-width="3"/>
+<line x1="880" y1="300" x2="880" y2="252" stroke="#b7bacb" stroke-width="4" stroke-linecap="round"/>
+<line x1="880" y1="300" x2="916" y2="318" stroke="#f5b544" stroke-width="4" stroke-linecap="round"/>
+<circle cx="880" cy="300" r="5" fill="#f5b544"/>
+<text x="880" y="392" font-family="monospace" font-size="26" fill="#f5b544" text-anchor="middle">5h 18m</text>
+<!-- left text -->
+<text x="70" y="180" font-family="sans-serif" font-size="64" font-weight="bold" fill="#f2f3f8">Five months to build.</text>
+<text x="70" y="255" font-family="sans-serif" font-size="64" font-weight="bold" fill="#b9a5ff">Five hours to break.</text>
+<text x="70" y="330" font-family="sans-serif" font-size="30" fill="#b7bacb">Zero Energy — the UK AI Security Institute's</text>
+<text x="70" y="372" font-family="sans-serif" font-size="30" fill="#b7bacb">hardest cyber range, solved on first use.</text>
+<rect x="70" y="420" width="150" height="52" rx="8" fill="none" stroke="#f5b544" stroke-width="2"/>
+<text x="145" y="455" font-family="monospace" font-size="28" fill="#f5b544" text-anchor="middle">$50 a solve</text>
+<text x="70" y="540" font-family="sans-serif" font-size="22" fill="#7d8098">GPT-6.2 Astra · 12 runs, 12 solves · AISI, 1 December 2026</text>
+<text x="70" y="575" font-family="sans-serif" font-size="22" fill="#7d8098">A floor, not a ceiling.</text>
+</svg>

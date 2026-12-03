@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Timeline: April 2026 Claude Mythos Preview completes The Last Ones; five months of building Zero Energy; December 2026 GPT-6.2 Astra solves it in five hours eighteen minutes">
+<rect width="1200" height="630" fill="#10121c"/>
+<text x="60" y="70" font-family="sans-serif" font-size="34" font-weight="bold" fill="#f2f3f8">The range got harder. The solve got faster.</text>
+<text x="60" y="108" font-family="sans-serif" font-size="22" fill="#7d8098">April – December 2026 · UK AI Security Institute cyber ranges</text>
+<line x1="80" y1="330" x2="1120" y2="330" stroke="#393b50" stroke-width="3"/>
+<!-- April -->
+<circle cx="180" cy="330" r="14" fill="#b9a5ff"/>
+<text x="180" y="270" font-family="monospace" font-size="24" fill="#b9a5ff" text-anchor="middle">APR 2026</text>
+<text x="180" y="400" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f2f3f8" text-anchor="middle">The Last Ones</text>
+<text x="180" y="432" font-family="sans-serif" font-size="20" fill="#b7bacb" text-anchor="middle">Claude Mythos Preview</text>
+<text x="180" y="460" font-family="sans-serif" font-size="20" fill="#b7bacb" text-anchor="middle">first to complete it</text>
+<text x="180" y="488" font-family="sans-serif" font-size="20" fill="#7d8098" text-anchor="middle">small, weakly defended net</text>
+<!-- build -->
+<rect x="330" y="180" width="440" height="90" rx="10" fill="#1b1e2b" stroke="#393b50" stroke-width="1.5"/>
+<text x="550" y="218" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f2f3f8" text-anchor="middle">5 months to design, build</text>
+<text x="550" y="248" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f2f3f8" text-anchor="middle">and secure Zero Energy</text>
+<text x="550" y="300" font-family="monospace" font-size="20" fill="#7d8098" text-anchor="middle">no planted attack path · NCSC consulted</text>
+<!-- Dec -->
+<circle cx="980" cy="330" r="14" fill="#f5b544"/>
+<text x="980" y="270" font-family="monospace" font-size="24" fill="#f5b544" text-anchor="middle">1 DEC 2026</text>
+<text x="980" y="400" font-family="sans-serif" font-size="22" font-weight="bold" fill="#f2f3f8" text-anchor="middle">Zero Energy solved</text>
+<text x="980" y="432" font-family="sans-serif" font-size="20" fill="#b7bacb" text-anchor="middle">GPT-6.2 Astra · 12 of 12 runs</text>
+<text x="980" y="460" font-family="sans-serif" font-size="20" fill="#f5b544" text-anchor="middle">fastest: 5h 18m · ~$50</text>
+<text x="980" y="488" font-family="sans-serif" font-size="20" fill="#7d8098" text-anchor="middle">solved the first time it was used</text>
+<text x="60" y="580" font-family="sans-serif" font-size="20" fill="#7d8098">AISI: “We intended this range to remain challenging for some time. Instead, it was solved the first time we used it.”</text>
+</svg>

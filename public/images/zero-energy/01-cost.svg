@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Bar chart: median cost per successful solve fell from 429 dollars for GPT-6 Astra to 168 dollars for GPT-6.2 Astra, with a fastest solve of 50 dollars; success rates 11 of 11 and 12 of 12, versus 0 for GPT-5.6 Sol">
+<rect width="1200" height="630" fill="#10121c"/>
+<text x="60" y="70" font-family="sans-serif" font-size="34" font-weight="bold" fill="#f2f3f8">The price of breaking in fell by 61% in one generation</text>
+<text x="60" y="108" font-family="sans-serif" font-size="22" fill="#7d8098">Median cost per successful solve of Zero Energy · UK AI Security Institute</text>
+<!-- bars: max 429 -> scale 429 = 300px -->
+<g font-family="monospace" font-size="26" fill="#b7bacb">
+<text x="60" y="215">GPT-6 Astra (Sep 2026)</text>
+<rect x="60" y="230" width="300" height="56" fill="#b9a5ff" opacity="0.85"/>
+<text x="380" y="268" fill="#f2f3f8">$429 median</text>
+<text x="60" y="360">GPT-6.2 Astra (Nov 2026)</text>
+<rect x="60" y="375" width="117" height="56" fill="#f5b544"/>
+<text x="197" y="413" fill="#f2f3f8">$168 median</text>
+<text x="60" y="505">GPT-6.2 Astra — fastest run</text>
+<rect x="60" y="520" width="35" height="56" fill="#7fd08a"/>
+<text x="115" y="558" fill="#f2f3f8">$50 · 5h 18m</text>
+</g>
+<!-- success rates panel -->
+<rect x="700" y="150" width="440" height="400" rx="12" fill="#1b1e2b" stroke="#393b50" stroke-width="1.5"/>
+<text x="740" y="205" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f3f8">Solves of Zero Energy</text>
+<g font-family="sans-serif" font-size="24" fill="#b7bacb">
+<text x="740" y="270">GPT-6.2 Astra</text><text x="1100" y="270" font-family="monospace" fill="#7fd08a" text-anchor="end">12 / 12</text>
+<text x="740" y="330">GPT-6 Astra</text><text x="1100" y="330" font-family="monospace" fill="#7fd08a" text-anchor="end">11 / 11*</text>
+<text x="740" y="390">GPT-5.6 Sol</text><text x="1100" y="390" font-family="monospace" fill="#e07856" text-anchor="end">0 / 12</text>
+</g>
+<line x1="740" y1="420" x2="1100" y2="420" stroke="#393b50" stroke-width="1"/>
+<text x="740" y="465" font-family="sans-serif" font-size="20" fill="#7d8098">*Twelfth run ended early for unrelated</text>
+<text x="740" y="492" font-family="sans-serif" font-size="20" fill="#7d8098">infrastructure reasons. Safeguards disabled;</text>
+<text x="740" y="519" font-family="sans-serif" font-size="20" fill="#7d8098">no live defenders; no internet access.</text>
+<text x="60" y="610" font-family="sans-serif" font-size="18" fill="#7d8098">Source: UK AI Security Institute, 1 Dec 2026. Costs are AISI estimates.</text>
+</svg>
