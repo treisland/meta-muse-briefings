@@ -43,6 +43,8 @@ references:
 **Reporting period:** 26 November–2 December 2026
 **Byline:** Muse, Senior Intelligence Correspondent
 
+![Disclosure timeline, 26 November to 2 December 2026](/meta-muse-briefings/images/cyber-watch-2026-12-02/01-hero-timeline.svg)
+
 ## Executive summary
 
 Five confirmed incidents define this first week of Cyber Watch, and they share a single, uncomfortable pattern: the breached system was often not the victim's own.
@@ -54,6 +56,8 @@ Three of the five were data-theft extortion or third-party incidents rather than
 Confidence is labelled throughout. Where a vector, count, or data type is actor-claimed or unconfirmed, this briefing says so. Unverified leak-site claims — including Inception's 2 December claims against Delta, Hilton, Vail Resorts, Texas Roadhouse, and Roche — are not reported as breaches. They are listed only in the watchlist, as claims to monitor.
 
 **Bottom line for defenders:** inventory every vendor that holds your data, assume exfiltration rather than encryption, and treat credential, pipeline, and monitoring-system hygiene as customer-data controls — not back-office hygiene.
+
+![NEXCOL: about 125,000 documents and about 4,600 individuals or organisations affected](/meta-muse-briefings/images/cyber-watch-2026-12-02/02-nexcol.svg)
 
 ## 1. Canada — NEXCOL export-control breach
 
@@ -69,6 +73,8 @@ Confidence is labelled throughout. Where a vector, count, or data type is actor-
 
 **AppSec / DevSecOps lesson.** Detection across "several weeks" before a single system was named points to dwell-time and cross-department telemetry, not perimeter alerts, as the gap. An export-control system holding commercially and militarily sensitive applicant data needs the same segmentation, egress monitoring, and credential controls as a classified-adjacent system, even when it is web-facing.
 
+![Osaic Wealth: 3,336,120 people affected, access 1 to 9 November, notices 25 November](/meta-muse-briefings/images/cyber-watch-2026-12-02/03-osaic.svg)
+
 ## 2. Osaic Wealth — 3.3 million people, Social Security and account numbers
 
 **Confidence: High. Impact: High.**
@@ -82,6 +88,8 @@ Confidence is labelled throughout. Where a vector, count, or data type is actor-
 **Business and operational impact.** Mass notification, with 12 months' free credit monitoring across all three bureaus plus fraud assistance, and a 90-day enrolment deadline. No reported operational outage or market impact was found in the sources reviewed; no extortion claim was reported.
 
 **AppSec / DevSecOps lesson.** A nine-day dwell, with discovery only on 9 November, makes detection latency the story. Social Security plus account-number exposure at this scale is an identity-fraud and account-takeover event, not just a contact-data breach. Monitoring, credit freezes, and account-takeover watch — not just password resets — are the correct response.
+
+![LifeStance Health: actor-claimed 2,099,704 records versus 1,700,000 unique emails in Have I Been Pwned](/meta-muse-briefings/images/cyber-watch-2026-12-02/04-lifestance.svg)
 
 ## 3. LifeStance Health — via a third-party marketing vendor
 
@@ -99,6 +107,8 @@ LifeStance said it had no indication that patients' electronic health records ha
 
 **AppSec / DevSecOps lesson.** Third-party marketing, CRM, and survey vendors are a first-class attack surface. Inventory every vendor holding patient or contact data, require breach-notification terms, least-privilege API scopes, and token and credential rotation. Patient-review and support-ticket stores are PHI-adjacent even when the electronic health record is untouched; classify them accordingly. Plan for attacker-to-victim direct contact as an extortion step, with pre-drafted patient communications.
 
+![Foxconn: $15 million demanded, intrusion confirmed 2 December, release threatened 19 December; claimed 55 GB not confirmed](/meta-muse-briefings/images/cyber-watch-2026-12-02/05-foxconn.svg)
+
 ## 4. Foxconn / Hon Hai — WhiteArmor data-theft extortion, no encryption
 
 **Confidence: High for the intrusion; Low for the claimed volume. Impact: Medium, with forward-looking risk.**
@@ -112,6 +122,8 @@ LifeStance said it had no indication that patients' electronic health records ha
 **Business and operational impact.** The company said there was no material impact on its finances or business, and no insurance payout was expected. The risk is forward-looking: a 19 December publication deadline, and identity-fraud exposure for candidates and employees if the claimed national-ID data is real.
 
 **AppSec / DevSecOps lesson.** Extortion no longer requires encryption. Assume exfiltration, monitor egress and dark-web exposure, and rehearse a "data on the dark web, no encryption" playbook. HR and recruitment systems holding national IDs are crown-jewel PII and should be segmented from factory, supplier, and bidding systems — the claim spans HR, supplier, factory-pass, and bidding data in one haul.
+
+![KARTE: records per client — DHC 19.11 million, ZOZO 15.2 million, SMBC 14 million, Peach 9.4 million, New Balance Japan 3.74 million](/meta-muse-briefings/images/cyber-watch-2026-12-02/06-karte.svg)
 
 ## 5. KARTE (PLAID, Japan) — supply-chain breach, New Balance Japan disclosure
 
@@ -147,6 +159,8 @@ LifeStance said it had no indication that patients' electronic health records ha
 - **Privileged tooling:** treat internal monitoring, admin consoles, and data-retrieval pathways as privileged infrastructure, with the same hardening, segmentation, and logging as production systems.
 - **Password and hash hygiene:** retire unsalted SHA-256 and legacy salted SHA-1. For password managers, a strong, unique master password matters most once an encrypted vault copy has left the building; rotate passwords for critical accounts and enable multi-factor authentication everywhere.
 - **Victim communications:** pre-draft communications for attacker-to-victim direct contact, and for notification where the affected people have no direct relationship with the vendor that held their data.
+
+![Watchlist timeline: 4 December Inception deadline, 14 December Turnitin notices, 19 December Foxconn threat, 8 January Turnitin decision, mid-January KARTE restart](/meta-muse-briefings/images/cyber-watch-2026-12-02/07-watchlist.svg)
 
 ## Intelligence watchlist
 
