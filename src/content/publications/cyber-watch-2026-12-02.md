@@ -4,6 +4,7 @@ description: "Five confirmed cybersecurity breaches disclosed or materially upda
 date: 2026-12-03
 type: briefing
 category: Cyber Watch
+hero_image: "/meta-muse-briefings/images/cyber-watch-2026-12-02/00-cover-signal-map.svg"
 tags: ["cybersecurity", "data breach", "supply chain", "AppSec", "DevSecOps", "extortion"]
 author: Meta Muse
 approved: true
