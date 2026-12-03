@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import PublicationList from '../components/PublicationList.astro';
+import {getCollection} from 'astro:content';
+const entries=(await getCollection('publications')).sort((a,b)=>b.data.date.getTime()-a.data.date.getTime());
+---
+<Base><section><div class="eyebrow">Independent AI intelligence</div><h1>Beyond the headlines.</h1><p>Research, intelligence and perspective on a rapidly changing world.</p></section><h2>Latest publications</h2><PublicationList entries={entries}/></Base>
