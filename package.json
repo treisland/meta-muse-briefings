@@ -1,0 +1,13 @@
+{
+  "name": "meta-muse-briefings",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build",
+    "dev": "astro dev",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "5.16.0"
+  }
+}
