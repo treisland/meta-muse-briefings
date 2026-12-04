@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Cover: a padlock whose shackle is a cracked timeline, with 2029 crossed out and replaced by 2027">
+<rect width="1200" height="630" fill="#10121c"/>
+<!-- faint lattice grid -->
+<g stroke="#393b50" stroke-width="1" opacity="0.35">
+<line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="240" x2="1200" y2="240"/>
+<line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="480" x2="1200" y2="480"/>
+<line x1="200" y1="0" x2="200" y2="630"/><line x1="400" y1="0" x2="400" y2="630"/>
+<line x1="600" y1="0" x2="600" y2="630"/><line x1="800" y1="0" x2="800" y2="630"/>
+<line x1="1000" y1="0" x2="1000" y2="630"/>
+</g>
+<circle cx="880" cy="300" r="250" fill="#b9a5ff" opacity="0.07"/>
+<circle cx="880" cy="300" r="215" fill="none" stroke="#393b50" stroke-width="1.5"/>
+<circle cx="880" cy="300" r="175" fill="none" stroke="#393b50" stroke-width="1" stroke-dasharray="4 6"/>
+<!-- padlock body -->
+<rect x="800" y="300" width="160" height="130" rx="14" fill="#1b1e2b" stroke="#b9a5ff" stroke-width="3"/>
+<circle cx="880" cy="350" r="16" fill="#b9a5ff"/>
+<rect x="872" y="358" width="16" height="42" rx="6" fill="#b9a5ff"/>
+<!-- shackle: cracked, amber -->
+<path d="M 820 300 L 820 250 A 60 60 0 0 1 940 250 L 940 300" fill="none" stroke="#f5b544" stroke-width="8" stroke-linecap="round"/>
+<path d="M 880 190 L 862 214 L 884 232 L 866 258" fill="none" stroke="#f5b544" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- crack spark -->
+<g stroke="#f5b544" stroke-width="3" stroke-linecap="round">
+<line x1="880" y1="150" x2="880" y2="128"/><line x1="912" y1="162" x2="930" y2="148"/>
+<line x1="848" y1="162" x2="830" y2="148"/>
+</g>
+<!-- left text -->
+<text x="70" y="180" font-family="sans-serif" font-size="64" font-weight="bold" fill="#f2f3f8">Encryption had</text>
+<text x="70" y="255" font-family="sans-serif" font-size="64" font-weight="bold" fill="#f2f3f8">until the 2030s.</text>
+<text x="70" y="330" font-family="sans-serif" font-size="30" fill="#b7bacb">Then AI started doing the maths.</text>
+<text x="70" y="372" font-family="sans-serif" font-size="30" fill="#b7bacb">Now the deadline is 2027.</text>
+<!-- crossed-out 2029 -> 2027 -->
+<text x="70" y="470" font-family="monospace" font-size="44" fill="#7d8098" text-decoration="line-through">2029</text>
+<text x="210" y="470" font-family="monospace" font-size="44" fill="#f5b544" font-weight="bold">&#8594; 2027</text>
+<text x="70" y="540" font-family="sans-serif" font-size="22" fill="#7d8098">NSA advisory, 2 December 2026 · Cloudflare, 3 December 2026</text>
+<text x="70" y="575" font-family="sans-serif" font-size="22" fill="#7d8098">Nothing confirmed broken. Everything on a clock.</text>
+</svg>

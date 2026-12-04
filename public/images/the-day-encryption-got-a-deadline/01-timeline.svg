@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Timeline: 30 November Anthropic papers, 2 December NSA advisory and joint statements, 3 December Cloudflare deadline move and bitcoin fall">
+<rect width="1200" height="420" fill="#10121c"/>
+<text x="60" y="60" font-family="sans-serif" font-size="28" font-weight="bold" fill="#f2f3f8">Forty-eight hours that moved encryption's timetable</text>
+<!-- axis -->
+<line x1="80" y1="220" x2="1140" y2="220" stroke="#393b50" stroke-width="2"/>
+<!-- nodes -->
+<g font-family="sans-serif">
+<circle cx="180" cy="220" r="12" fill="#b9a5ff"/>
+<circle cx="560" cy="220" r="12" fill="#f5b544"/>
+<circle cx="940" cy="220" r="12" fill="#f5b544"/>
+<text x="180" y="180" font-size="24" font-weight="bold" fill="#b9a5ff" text-anchor="middle">30 Nov</text>
+<text x="560" y="180" font-size="24" font-weight="bold" fill="#f5b544" text-anchor="middle">2 Dec</text>
+<text x="940" y="180" font-size="24" font-weight="bold" fill="#f5b544" text-anchor="middle">3 Dec</text>
+<text x="180" y="270" font-size="20" fill="#b7bacb" text-anchor="middle">Anthropic publishes four</text>
+<text x="180" y="298" font-size="20" fill="#b7bacb" text-anchor="middle">papers on a quantum</text>
+<text x="180" y="326" font-size="20" fill="#b7bacb" text-anchor="middle">algorithm vs lattice crypto</text>
+<text x="180" y="354" font-size="18" fill="#7d8098" text-anchor="middle">CIRG: practical impact small</text>
+<text x="560" y="270" font-size="20" fill="#b7bacb" text-anchor="middle">NSA: "immediately accelerate"</text>
+<text x="560" y="298" font-size="20" fill="#b7bacb" text-anchor="middle">to post-quantum crypto</text>
+<text x="560" y="326" font-size="20" fill="#b7bacb" text-anchor="middle">Eight tech giants back the call</text>
+<text x="560" y="354" font-size="18" fill="#7d8098" text-anchor="middle">Agencies: no immediate, widespread threat</text>
+<text x="940" y="270" font-size="20" fill="#b7bacb" text-anchor="middle">Cloudflare: fully post-quantum</text>
+<text x="940" y="298" font-size="20" fill="#b7bacb" text-anchor="middle">by 2027, not 2029</text>
+<text x="940" y="326" font-size="20" fill="#b7bacb" text-anchor="middle">Bitcoin falls ~14% on the day</text>
+<text x="940" y="354" font-size="18" fill="#7d8098" text-anchor="middle">Crypto market below $2 trillion</text>
+</g>
+</svg>
