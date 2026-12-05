@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Bar chart of Australia's largest breaches: Latitude 14.1 million, Woolworths database 14 million (affected count unconfirmed), MediSecure 12.9 million, Medibank 9.7 million, Optus 9.5 million">
+<defs>
+<pattern id="hatch" width="10" height="10" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+<rect width="10" height="10" fill="#f5b544" opacity="0.25"/>
+<line x1="0" y1="0" x2="0" y2="10" stroke="#f5b544" stroke-width="3"/>
+</pattern>
+</defs>
+<rect width="1200" height="480" fill="#10121c"/>
+<text x="60" y="56" font-family="sans-serif" font-size="28" font-weight="bold" fill="#f2f3f8">Australia's largest breaches, by people affected</text>
+<text x="60" y="92" font-family="sans-serif" font-size="20" fill="#7d8098">Woolworths is shown hatched: 14m is the size of the database breached — the affected count is still being assessed.</text>
+<g font-family="sans-serif">
+<!-- scale: 15m = 760px, x0 = 260 -->
+<!-- Latitude 14.1 -->
+<text x="60" y="158" font-size="22" fill="#b7bacb">Latitude</text>
+<text x="60" y="184" font-size="18" fill="#7d8098">2023</text>
+<rect x="260" y="132" width="714" height="34" fill="#b9a5ff"/>
+<text x="990" y="157" font-size="22" font-weight="bold" fill="#f2f3f8">14.1m</text>
+<!-- Woolworths 14.0 -->
+<text x="60" y="228" font-size="22" fill="#b7bacb">Woolworths</text>
+<text x="60" y="254" font-size="18" fill="#7d8098">Dec 2026</text>
+<rect x="260" y="202" width="709" height="34" fill="url(#hatch)" stroke="#f5b544" stroke-width="2"/>
+<text x="985" y="227" font-size="22" font-weight="bold" fill="#f5b544">~14m *</text>
+<!-- MediSecure 12.9 -->
+<text x="60" y="298" font-size="22" fill="#b7bacb">MediSecure</text>
+<text x="60" y="324" font-size="18" fill="#7d8098">2024</text>
+<rect x="260" y="272" width="653" height="34" fill="#b9a5ff" opacity="0.75"/>
+<text x="929" y="297" font-size="22" font-weight="bold" fill="#f2f3f8">12.9m</text>
+<!-- Medibank 9.7 -->
+<text x="60" y="368" font-size="22" fill="#b7bacb">Medibank</text>
+<text x="60" y="394" font-size="18" fill="#7d8098">2022</text>
+<rect x="260" y="342" width="491" height="34" fill="#b9a5ff" opacity="0.55"/>
+<text x="767" y="367" font-size="22" font-weight="bold" fill="#f2f3f8">9.7m</text>
+<!-- Optus 9.5 -->
+<text x="60" y="438" font-size="22" fill="#b7bacb">Optus</text>
+<text x="60" y="464" font-size="18" fill="#7d8098">2022</text>
+<rect x="260" y="412" width="481" height="34" fill="#b9a5ff" opacity="0.4"/>
+<text x="757" y="437" font-size="22" font-weight="bold" fill="#f2f3f8">9.5m</text>
+</g>
+<text x="60" y="470" font-family="sans-serif" font-size="18" fill="#7d8098">* Database size, not a confirmed victim count. Sources: company disclosures; AAP, 4 Dec 2026.</text>
+</svg>
