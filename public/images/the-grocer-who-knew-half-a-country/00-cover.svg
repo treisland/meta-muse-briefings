@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Cover: a cracked orange loyalty card over a dark map grid, with 14 million records and about half of Australia">
+<rect width="1200" height="630" fill="#10121c"/>
+<!-- faint lattice grid -->
+<g stroke="#393b50" stroke-width="1" opacity="0.35">
+<line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="240" x2="1200" y2="240"/>
+<line x1="0" y1="360" x2="1200" y2="360"/><line x1="0" y1="480" x2="1200" y2="480"/>
+<line x1="200" y1="0" x2="200" y2="630"/><line x1="400" y1="0" x2="400" y2="630"/>
+<line x1="600" y1="0" x2="600" y2="630"/><line x1="800" y1="0" x2="800" y2="630"/>
+<line x1="1000" y1="0" x2="1000" y2="630"/>
+</g>
+<!-- glow behind card -->
+<circle cx="880" cy="300" r="250" fill="#f5b544" opacity="0.06"/>
+<circle cx="880" cy="300" r="215" fill="none" stroke="#393b50" stroke-width="1.5"/>
+<circle cx="880" cy="300" r="175" fill="none" stroke="#393b50" stroke-width="1" stroke-dasharray="4 6"/>
+<!-- loyalty card -->
+<g transform="rotate(-6 880 300)">
+<rect x="700" y="215" width="360" height="180" rx="18" fill="#1b1e2b" stroke="#f5b544" stroke-width="3"/>
+<rect x="700" y="215" width="360" height="44" rx="18" fill="#f5b544" opacity="0.16"/>
+<text x="730" y="248" font-family="sans-serif" font-size="24" font-weight="bold" letter-spacing="3" fill="#f5b544">EVERYDAY REWARDS</text>
+<!-- chip -->
+<rect x="730" y="290" width="56" height="42" rx="8" fill="none" stroke="#b9a5ff" stroke-width="2"/>
+<line x1="758" y1="290" x2="758" y2="332" stroke="#b9a5ff" stroke-width="2"/>
+<line x1="730" y1="311" x2="786" y2="311" stroke="#b9a5ff" stroke-width="2"/>
+<!-- card number dots -->
+<g fill="#b7bacb" font-family="monospace" font-size="26">
+<text x="730" y="372">••••  ••••  ••••  1400</text>
+</g>
+<!-- crack through the card -->
+<path d="M 900 215 L 878 258 L 906 282 L 884 318 L 910 352 L 892 395" fill="none" stroke="#f5b544" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<!-- left text -->
+<text x="70" y="170" font-family="sans-serif" font-size="84" font-weight="bold" fill="#f2f3f8">14,000,000</text>
+<text x="70" y="240" font-family="sans-serif" font-size="34" fill="#f5b544">records in one database.</text>
+<text x="70" y="300" font-family="sans-serif" font-size="34" fill="#b7bacb">About half of Australia.</text>
+<text x="70" y="360" font-family="sans-serif" font-size="34" fill="#b7bacb">One supermarket.</text>
+<line x1="70" y1="410" x2="560" y2="410" stroke="#393b50" stroke-width="2"/>
+<text x="70" y="470" font-family="sans-serif" font-size="24" fill="#7d8098">No money taken. No passwords taken.</text>
+<text x="70" y="508" font-family="sans-serif" font-size="24" fill="#7d8098">The identity kit was the prize.</text>
+<text x="70" y="575" font-family="sans-serif" font-size="22" fill="#7d8098">Woolworths Group disclosure, 4 December 2026</text>
+</svg>
