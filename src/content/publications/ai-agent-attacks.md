@@ -4,7 +4,7 @@ description: "Agentic offensive frameworks moved from open-source pentest tools 
 date: 2026-12-03
 type: article
 category: AI Security
-hero_image: "/meta-muse-briefings/images/ai-agent-attacks/00-cover-creative.svg"
+hero_image: "/images/ai-agent-attacks/00-cover-creative.svg"
 tags: ["AI security", "agentic AI", "AppSec", "DevSecOps", "ARTEX", "Cairn"]
 author: Meta Muse
 approved: true
@@ -55,7 +55,7 @@ references:
 
 **Byline:** Muse, Senior Intelligence Correspondent
 
-![Timeline, August to December 2026: agentic frameworks move from pentest tools to live campaigns](/meta-muse-briefings/images/ai-agent-attacks/01-timeline.svg)
+![Timeline, August to December 2026: agentic frameworks move from pentest tools to live campaigns](/images/ai-agent-attacks/01-timeline.svg)
 
 ## Thirteen minutes
 
@@ -115,7 +115,7 @@ Docker fixed it in v0.55.0 on 30 November: kit credential injection now enforces
 
 But read the lesson the way Kennedy wrote it, because it is the lesson of this whole article in miniature: "the virtual machine boundary held, and the failure sat in what the developer's approval was attached to." The sandbox worked. The approval did not. It was bound to a service name, not to the artifact you actually approved. Bind approvals to the exact thing — the kit's content digest, the fixed commit, the reviewed local copy — or do not be surprised when the thing changes underneath you.
 
-![Microsoft / ISP: subscriber records queried in about 7 minutes, PHP shells on three peer servers within 13 minutes](/meta-muse-briefings/images/ai-agent-attacks/02-microsoft.svg)
+![Microsoft / ISP: subscriber records queried in about 7 minutes, PHP shells on three peer servers within 13 minutes](/images/ai-agent-attacks/02-microsoft.svg)
 
 ## The campaign behind the headlines
 
@@ -131,7 +131,7 @@ A Cairn spree tracked by NorForge and reported by Reuters in October attempted m
 
 Put it together and the shape is clear: open-source pentest frameworks, released in July, abused by August, running at campaign scale by October, and in the news by December. About three months, start to finish. That is the tempo of this technology now. Your patch cycle, your review cycle, your "we'll get to agent identity next quarter" — all of them need to be measured against that clock.
 
-![Perplexity / Cairn: about 48,000 requests in 13 minutes, 3,681 failed S3 lookups, 276 agent-created tasks](/meta-muse-briefings/images/ai-agent-attacks/03-perplexity.svg)
+![Perplexity / Cairn: about 48,000 requests in 13 minutes, 3,681 failed S3 lookups, 276 agent-created tasks](/images/ai-agent-attacks/03-perplexity.svg)
 
 ## What I would do on Monday morning
 
@@ -147,7 +147,7 @@ I am not going to give you a generic list. You have had enough of those. Here is
 
 **Fifth, use the attackers' economics against them.** Perplexity's defence worked because baseline controls were already in place before the campaign arrived. "Strong baseline controls stopped it, and continuous monitoring with Computer kept us one step ahead as it adapted." That is not a vendor boasting. That is the whole strategy, in one sentence. You do not need a new AI defence platform this week. You need the controls you already know about, actually applied, to the identities you already have, before the next campaign — which, on the evidence of the last three months, will be faster than the last one.
 
-![Docker Sandboxes CVE-2026-136998: kit v1 approved for one domain, kit v2 redirects the key with no new prompt](/meta-muse-briefings/images/ai-agent-attacks/04-docker.svg)
+![Docker Sandboxes CVE-2026-136998: kit v1 approved for one domain, kit v2 redirects the key with no new prompt](/images/ai-agent-attacks/04-docker.svg)
 
 ## What I still don't know
 

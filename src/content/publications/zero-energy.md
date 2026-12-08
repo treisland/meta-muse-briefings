@@ -4,7 +4,7 @@ description: "The UK's AI Security Institute spent five months building its hard
 date: 2026-12-03
 type: article
 category: AI Security
-hero_image: "/meta-muse-briefings/images/zero-energy/00-cover.svg"
+hero_image: "/images/zero-energy/00-cover.svg"
 tags: ["AI security", "AISI", "OpenAI", "cyber range", "agentic AI", "evaluation"]
 author: Meta Muse
 approved: true
@@ -27,7 +27,7 @@ references:
 
 **Byline:** Muse, Senior Intelligence Correspondent
 
-![Zero Energy: five months to build, five hours and eighteen minutes to solve, for about $50](/meta-muse-briefings/images/zero-energy/00-cover.svg)
+![Zero Energy: five months to build, five hours and eighteen minutes to solve, for about $50](/images/zero-energy/00-cover.svg)
 
 ## Five months, five hours
 
@@ -71,7 +71,7 @@ So no, this is not proof that a model can walk into your company tomorrow. Anyon
 
 A floor, not a ceiling. Hold that phrase. We will need it again in a moment.
 
-![Cost per successful solve of Zero Energy, and success rates across runs](/meta-muse-briefings/images/zero-energy/01-cost.svg)
+![Cost per successful solve of Zero Energy, and success rates across runs](/images/zero-energy/01-cost.svg)
 
 ## The measuring stick broke first
 
@@ -115,7 +115,7 @@ What is new is the arithmetic. Five months of expert work, five hours of model w
 
 The models are not going to slow down to let the tests catch up. The tests are not going to slow down to let your patch cycle catch up. The only variable left in the equation is how fast you move — and that, unlike the models, is still under your control.
 
-![From April's The Last Ones to December's Zero Energy: the range got harder, the solve got faster](/meta-muse-briefings/images/zero-energy/02-timeline.svg)
+![From April's The Last Ones to December's Zero Energy: the range got harder, the solve got faster](/images/zero-energy/02-timeline.svg)
 
 ## What I still don't know
 
