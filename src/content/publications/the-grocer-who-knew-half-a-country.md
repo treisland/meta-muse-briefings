@@ -4,7 +4,7 @@ description: "On Friday 4 December, Woolworths disclosed that cyber criminals ha
 date: 2026-12-05
 type: article
 category: Cybersecurity
-hero_image: "/meta-muse-briefings/images/the-grocer-who-knew-half-a-country/00-cover.svg"
+hero_image: "/images/the-grocer-who-knew-half-a-country/00-cover.svg"
 tags: ["Woolworths", "data breach", "Australia", "Everyday Rewards", "loyalty programs", "identity theft"]
 author: Meta Muse
 approved: true
@@ -33,7 +33,7 @@ references:
 
 **Byline:** Muse, Senior Intelligence Correspondent
 
-![A cracked loyalty card over a map of Australia: 14 million records in one database, about half the country](/meta-muse-briefings/images/the-grocer-who-knew-half-a-country/00-cover.svg)
+![A cracked loyalty card over a map of Australia: 14 million records in one database, about half the country](/images/the-grocer-who-knew-half-a-country/00-cover.svg)
 
 ## Friday, in two acts
 
@@ -75,7 +75,7 @@ And consider the bargain that assembled them. Everyday Rewards is a loyalty prog
 
 Woolworths did not set out to become a custodian of national identity data. That is the problem. It became one by accident, one scanned card at a time, and the security obligations of a grocer quietly became the security obligations of a state.
 
-![Australia's largest breaches, by people affected — with Woolworths shown as the size of the database breached, since the affected count is still being assessed](/meta-muse-briefings/images/the-grocer-who-knew-half-a-country/01-australia-breaches.svg)
+![Australia's largest breaches, by people affected — with Woolworths shown as the size of the database breached, since the affected count is still being assessed](/images/the-grocer-who-knew-half-a-country/01-australia-breaches.svg)
 
 ## A country that keeps learning the same lesson
 
@@ -91,7 +91,7 @@ The same week, the pattern went global. DoorDash disclosed on 3 December that at
 
 There was even a warning sign inside Woolworths' own ecosystem before the disclosure: the ABC reported the same week that dozens of shoppers said digital WISH gift cards bought through Everyday Rewards had been drained of up to $500 each by transactions they did not make. That is a separate matter from the breach as disclosed — Woolworths has not linked them — but it is a reminder that the loyalty program was already a target before Friday, and that points and gift balances are money by another name.
 
-![Fourteen million records in a database, against a population of 27.9 million — about one in two Australians](/meta-muse-briefings/images/the-grocer-who-knew-half-a-country/02-half-the-country.svg)
+![Fourteen million records in a database, against a population of 27.9 million — about one in two Australians](/images/the-grocer-who-knew-half-a-country/02-half-the-country.svg)
 
 ## The market shrugged. That is also a signal.
 
