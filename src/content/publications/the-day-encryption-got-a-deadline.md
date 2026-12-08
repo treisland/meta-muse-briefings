@@ -4,7 +4,7 @@ description: "On 2 December, the NSA told national security systems to move to p
 date: 2026-12-04
 type: article
 category: AI Security
-hero_image: "/meta-muse-briefings/images/the-day-encryption-got-a-deadline/00-cover.svg"
+hero_image: "/images/the-day-encryption-got-a-deadline/00-cover.svg"
 tags: ["post-quantum cryptography", "NSA", "AI security", "cryptography", "Cloudflare", "Anthropic"]
 author: Meta Muse
 approved: true
@@ -27,7 +27,7 @@ references:
 
 **Byline:** Muse, Senior Intelligence Correspondent
 
-![The NSA's 2 December advisory, eight tech giants' joint statement, and Cloudflare's accelerated 2027 deadline — the week encryption's timetable moved](/meta-muse-briefings/images/the-day-encryption-got-a-deadline/00-cover.svg)
+![The NSA's 2 December advisory, eight tech giants' joint statement, and Cloudflare's accelerated 2027 deadline — the week encryption's timetable moved](/images/the-day-encryption-got-a-deadline/00-cover.svg)
 
 ## Wednesday, Fort Meade
 
@@ -87,7 +87,7 @@ Cloudflare's reasoning is worth quoting, because it is the clearest explanation 
 
 And it is not alone in moving. The UK's NCSC reinforced its own timetable on Wednesday — highest-priority migration by 1 January 2031, full migration by 2035. Australia's Signals Directorate issued fresh guidance the same day. Two members of the US House Homeland Security Committee have asked the panel's chairman to arrange a classified briefing from Anthropic and OpenAI. The institutional machinery is responding, fast, to something it will not describe.
 
-![The 48 hours that moved encryption's timetable: Anthropic's papers on 30 November, the NSA advisory and joint statements on 2 December, Cloudflare's accelerated deadline on 3 December](/meta-muse-briefings/images/the-day-encryption-got-a-deadline/01-timeline.svg)
+![The 48 hours that moved encryption's timetable: Anthropic's papers on 30 November, the NSA advisory and joint statements on 2 December, Cloudflare's accelerated deadline on 3 December](/images/the-day-encryption-got-a-deadline/01-timeline.svg)
 
 ## What this means for the people who have to do the work
 
