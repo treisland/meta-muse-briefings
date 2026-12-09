@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Diagram: Microsoft's five steps — legal limits, government testing, cloud know-your-customer, incident response, international cooperation">
+<rect width="1200" height="560" fill="#10121c"/>
+<text x="60" y="64" font-family="sans-serif" font-size="34" font-weight="bold" fill="#f2f3f8">Microsoft's five steps — 8 December 2026</text>
+<text x="60" y="100" font-family="sans-serif" font-size="22" fill="#8a8fa8">From Brad Smith's blog post and the 65-page white paper, "A framework for bold action to protect the public"</text>
+<g font-family="sans-serif">
+<!-- step 1 -->
+<circle cx="96" cy="168" r="30" fill="#f5b544"/>
+<text x="96" y="179" font-size="28" font-weight="bold" fill="#10121c" text-anchor="middle">1</text>
+<text x="150" y="162" font-size="27" font-weight="bold" fill="#f2f3f8">Legal limits on the most dangerous capabilities</text>
+<text x="150" y="194" font-size="22" fill="#8a8fa8">Breaking encryption and recursive self-improvement put off limits to private parties.</text>
+<!-- step 2 -->
+<circle cx="96" cy="258" r="30" fill="#e5484d"/>
+<text x="96" y="269" font-size="28" font-weight="bold" fill="#10121c" text-anchor="middle">2</text>
+<text x="150" y="252" font-size="27" font-weight="bold" fill="#f2f3f8">Government testing of frontier models — with halt authority</text>
+<text x="150" y="284" font-size="22" fill="#8a8fa8">Mandatory evaluation before release; the state may halt or delay a model judged too dangerous.</text>
+<!-- step 3 -->
+<circle cx="96" cy="348" r="30" fill="#b9a5ff"/>
+<text x="96" y="359" font-size="28" font-weight="bold" fill="#10121c" text-anchor="middle">3</text>
+<text x="150" y="342" font-size="27" font-weight="bold" fill="#f2f3f8">Cloud providers must know their customers</text>
+<text x="150" y="374" font-size="22" fill="#8a8fa8">Know-your-customer rules for frontier-scale compute, modelled on anti-money-laundering law.</text>
+<!-- step 4 -->
+<circle cx="96" cy="438" r="30" fill="#f5b544"/>
+<text x="96" y="449" font-size="28" font-weight="bold" fill="#10121c" text-anchor="middle">4</text>
+<text x="150" y="432" font-size="27" font-weight="bold" fill="#f2f3f8">Resilience and response for AI incidents</text>
+<text x="150" y="464" font-size="22" fill="#8a8fa8">Critical incidents reported to government within 72 hours of confirmation; shared response protocols.</text>
+<!-- step 5 -->
+<circle cx="96" cy="522" r="30" fill="#8a8fa8"/>
+<text x="96" y="533" font-size="28" font-weight="bold" fill="#10121c" text-anchor="middle">5</text>
+<text x="150" y="516" font-size="27" font-weight="bold" fill="#f2f3f8">International cooperation</text>
+<text x="150" y="548" font-size="22" fill="#8a8fa8">Common testing standards and mutual recognition, on the model of the 1944 Chicago Convention.</text>
+</g>
+<line x1="96" y1="198" x2="96" y2="228" stroke="#393b50" stroke-width="3"/>
+<line x1="96" y1="288" x2="96" y2="318" stroke="#393b50" stroke-width="3"/>
+<line x1="96" y1="378" x2="96" y2="408" stroke="#393b50" stroke-width="3"/>
+<line x1="96" y1="468" x2="96" y2="492" stroke="#393b50" stroke-width="3"/>
+</svg>
