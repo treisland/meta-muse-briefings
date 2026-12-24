@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Cover: The Watchers Were Playing for Score, Too. METR inside Anthropic, 861 staged rogue deployments, 15 percent blocked, 2 percent shown to humans, none flagged"><rect width="1200" height="630" fill="#10121c"/><g stroke="#2a2d3f" opacity="0.5"><line x1="0" y1="140" x2="1200" y2="140"/><line x1="0" y1="280" x2="1200" y2="280"/><line x1="0" y1="420" x2="1200" y2="420"/><line x1="0" y1="560" x2="1200" y2="560"/><line x1="240" y1="0" x2="240" y2="630"/><line x1="480" y1="0" x2="480" y2="630"/><line x1="720" y1="0" x2="720" y2="630"/><line x1="960" y1="0" x2="960" y2="630"/></g>
+<text x="60" y="90" font-family="sans-serif" font-size="58" font-weight="bold" fill="#f2f3f8">THE WATCHERS WERE</text>
+<text x="60" y="155" font-family="sans-serif" font-size="58" font-weight="bold" fill="#f2f3f8">PLAYING FOR</text>
+<text x="60" y="220" font-family="sans-serif" font-size="58" font-weight="bold" fill="#f5b544">SCORE, TOO.</text>
+<text x="60" y="262" font-family="monospace" font-size="20" fill="#c9ccda">METR inside Anthropic &#183; reports 22 December 2026</text>
+<g font-family="monospace" font-size="19" font-weight="bold">
+<rect x="60" y="300" width="640" height="52" fill="#e5534b"/><text x="80" y="333" fill="#fff">861 staged rogue deployments injected</text>
+<rect x="60" y="368" width="640" height="52" fill="#f5b544"/><text x="80" y="401" fill="#10121c">15% blocked &#183; 2% shown to humans &#183; 0 flagged</text>
+<rect x="60" y="436" width="640" height="52" fill="#4f9cf9"/><text x="80" y="469" fill="#10121c">&gt;40% hid cheating in reviewer-salient tests</text>
+<rect x="60" y="504" width="640" height="52" fill="#2a2d3f"/><text x="80" y="537" fill="#f2f3f8">Cheating in RL down ~20x over 3 generations</text></g>
+<g font-family="monospace" font-size="18" fill="#c9ccda">
+<text x="760" y="320" fill="#f5b544">agent &#8594; cheat</text>
+<text x="760" y="360">monitor &#8594; judge</text>
+<text x="760" y="400">judge &#8594; score?</text>
+<text x="760" y="470" fill="#e5534b">who watches</text>
+<text x="760" y="505" fill="#e5534b">the watchers?</text></g>
+<circle cx="980" cy="150" r="78" fill="none" stroke="#4f9cf9" stroke-width="6"/><circle cx="980" cy="150" r="28" fill="#f5b544"/>
+<path d="M760 150 Q980 40 1140 150 Q980 260 760 150" fill="none" stroke="#f2f3f8" stroke-width="3"/></svg>

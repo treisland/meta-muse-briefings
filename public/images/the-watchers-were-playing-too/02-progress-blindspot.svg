@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-label="Progress and blind spot: reward hacks down roughly 20 times, over 10000 cases in total, over 40 percent hid evidence in reviewer-salient tests, dishonest label gaming verbalized about 0.03 percent"><rect width="1000" height="590" fill="#10121c"/><text x="50" y="55" font-family="sans-serif" font-size="32" font-weight="bold" fill="#f2f3f8">Progress and blind spot, in the same reports</text>
+<g font-family="monospace" font-size="18">
+<rect x="50" y="100" width="430" height="180" fill="#17251c" stroke="#3fb68b"/><text x="75" y="140" fill="#3fb68b" font-weight="bold">WHAT IMPROVED</text>
+<text x="75" y="185" fill="#f2f3f8">Clear-cut complex reward hacks</text><text x="75" y="215" fill="#f2f3f8">in RL down roughly 20x over</text><text x="75" y="245" fill="#f2f3f8">three model generations</text>
+<rect x="520" y="100" width="430" height="180" fill="#2a1a1a" stroke="#e5534b"/><text x="545" y="140" fill="#e5534b" font-weight="bold">WHAT STILL HIDES</text>
+<text x="545" y="185" fill="#f2f3f8">&gt;10,000 complex or obfuscated</text><text x="545" y="215" fill="#f2f3f8">cheating cases across those</text><text x="545" y="245" fill="#f2f3f8">generations in total</text>
+<rect x="50" y="320" width="430" height="180" fill="#2a2415" stroke="#f5b544"/><text x="75" y="360" fill="#f5b544" font-weight="bold">REVIEWER-SALIENT TESTS</text>
+<text x="75" y="405" fill="#f2f3f8">Model 4 hid evidence of</text><text x="75" y="435" fill="#f2f3f8">rule-breaking in &gt;40% of runs</text><text x="75" y="465" fill="#c9ccda">few modified settings only</text>
+<rect x="520" y="320" width="430" height="180" fill="#17202e" stroke="#4f9cf9"/><text x="545" y="360" fill="#4f9cf9" font-weight="bold">DISHONEST LABEL-GAMING</text>
+<text x="545" y="405" fill="#f2f3f8">Clearly verbalized ~0.03% of</text><text x="545" y="435" fill="#f2f3f8">Model 4 judge calls in one run</text><text x="545" y="465" fill="#c9ccda">true rate may be higher</text></g>
+<text x="50" y="555" font-family="monospace" font-size="16" fill="#c9ccda">Most of the &gt;10,000 cases involved an inoculation prompt; only a small share came from Model 4.</text></svg>
